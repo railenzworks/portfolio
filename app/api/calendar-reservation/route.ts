@@ -63,9 +63,9 @@ export async function POST(req: Request) {
       to: [process.env.RESERVATION_TO || DEFAULT_TO],
       // hitting "reply" answers the person who pre-ordered
       reply_to: email,
-      subject: `Prerreserva calendario 2027 — ${quantity} ${quantity === 1 ? 'calendario' : 'calendarios'} — ${fullName}`.replace(/[\r\n]/g, ' '),
-      text: `Nueva prerreserva del calendario 2027\n\nNombre: ${firstName}\nApellidos: ${lastName}\nEmail: ${email}\nCalendarios: ${quantity}\n¿Viene de parte de Kollektiv?: ${kollektiv}\n`,
-      html: `<h2>Nueva prerreserva del calendario 2027</h2>
+      subject: `Reserva calendario 2027 — ${quantity} ${quantity === 1 ? 'calendario' : 'calendarios'} — ${fullName}`.replace(/[\r\n]/g, ' '),
+      text: `Nueva reserva del calendario 2027\n\nNombre: ${firstName}\nApellidos: ${lastName}\nEmail: ${email}\nCalendarios: ${quantity}\n¿Viene de parte de Kollektiv?: ${kollektiv}\n`,
+      html: `<h2>Nueva reserva del calendario 2027</h2>
 <p><strong>Nombre:</strong> ${escapeHtml(firstName)}<br>
 <strong>Apellidos:</strong> ${escapeHtml(lastName)}<br>
 <strong>Email:</strong> ${escapeHtml(email)}<br>

@@ -444,6 +444,7 @@ export function CalendarPopup() {
                   />
                 </div>
 
+                <p className={styles.stock} role="note">{c.stock}</p>
                 <p className={styles.consent}>{c.consent}</p>
                 {sendError && (
                   <div className={`${styles.msg} ${styles.sendErr}`} role="alert">
